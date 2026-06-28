@@ -15,10 +15,12 @@ npm-debug.log*
 *.tsbuildinfo
 
 # env
-.env
 .env*.local
 
 # editor
-.vscode/*
-!.vscode/extensions.json
 .idea/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
